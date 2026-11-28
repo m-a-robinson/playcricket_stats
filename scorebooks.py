@@ -1397,9 +1397,12 @@ reconcile/decisions.yaml's "J Bond" merge) rather than two players, since
 no other Bond appears in the 1st XI that season.
 
 Notable performance: G Greaves 194 and M Partington 93 in ELPM's
-declared 375/5 away at West Leigh CC (26-May), the joint-highest
-individual score and a maiden century seen in this archive's 2012
-transcription.
+declared 375/5 away at West Leigh CC (26-May). Greaves' 194 is his own
+career-best in this archive (above his 170 from 11-Jul-2010) and the
+highest score in any of the hand-transcribed scorebook matches, but not
+the club's all-time individual record: Jerjis Jeewa's 238 (07-Jul-2024)
+and A Rehman Chand's 196 (05-Aug-2017) are both higher across the full
+database.
 """
 
 SOURCE = "scorebook"
@@ -5597,12 +5600,12 @@ MATCHES = [
                 "extra_byes": 5, "extra_leg_byes": 1, "extra_wides": 2, "extra_no_balls": 1,
                 "extra_penalty_runs": 0, "total_extras": 9,
                 "bat": [
-                    _bat(1, "J Sheils", "b", "N Marsh", None, 39),
+                    _bat(1, "J Sheils", "b", "N Marsh", None, 30),
                     _bat(2, "I Wade", "ct", "A Iqbal", "K Coe", 6),
                     _bat(3, "G Greaves", "lbw", "N Marsh", None, 3),
                     _bat(4, "M Partington", "b", "P Meehan", None, 30),
                     _bat(5, "S Keyworth", "ct", "S Marsh", "M Jones", 0),
-                    _bat(6, "J Bond", "b", "R Brooks", None, 30),
+                    _bat(6, "J Bond", "b", "R Brooks", None, 39),
                     _bat(7, "C Greaves", "not out", None, None, 64),
                     _bat(8, "D Pearson", "did not bat"),
                     _bat(9, "P Hewart", "did not bat"),
@@ -5692,11 +5695,11 @@ MATCHES = [
                     _bat(1, "J Potts", "b", "S Dalton", None, 8),
                     _bat(2, "N Potts", "ct", "P Hewart", "I Wade", 24),
                     _bat(3, "C Bell", "b", "S Dalton", None, 8),
-                    _bat(4, "M Allen", "ct", "S Dalton", "I Wade", 13),
+                    _bat(4, "M Allen", "ct", "I Wade", "S Dalton", 13),
                     _bat(5, "N Bentham", "b", "I Wade", None, 9),
                     _bat(6, "M Crump", "b", "I Wade", None, 6),
                     _bat(7, "D Bentham", "b", "I Wade", None, 0),
-                    _bat(8, "G Collings", "ct", "M Partington", "P Hewart", 22),
+                    _bat(8, "G Collings", "ct", "M Partington", "D Moriarty", 22),
                     _bat(9, "H Adam", "b", "I Wade", None, 2),
                     _bat(10, "SH Patel", "not out", None, None, 5),
                     _bat(11, "S Rice", "run out", None, None, 2),
@@ -5824,6 +5827,7 @@ MATCHES = [
                     _bowl("S Keyworth", "5", 0, 37, 2),
                     _bowl("M Partington", "4", 0, 10, 3),
                     _bowl("G Young", "1", 0, 6, 0),
+                    _bowl("G Greaves", "2", 0, 13, 0),
                 ],
                 "fow": [],
             },
@@ -5876,7 +5880,7 @@ MATCHES = [
                     _bat(6, "D Moriarty", "b", "S Shah", None, 34),
                     _bat(7, "J Bond", "b", "D Mullkeen", None, 4),
                     _bat(8, "S Keyworth", "b", "L Holdsworth", None, 17),
-                    _bat(9, "P Hewart", "ct", "L Holdsworth", "L Holdsworth", 12),
+                    _bat(9, "P Hewart", "ct", "L Holdsworth", None, 12),
                     _bat(10, "L Birmingham", "not out", None, None, 12),
                     _bat(11, "A Redford", "ct", "D Mullkeen", None, 4),
                 ],
@@ -5985,16 +5989,16 @@ MATCHES = [
                 "extra_byes": 8, "extra_leg_byes": 8, "extra_wides": 7, "extra_no_balls": 0,
                 "extra_penalty_runs": 0, "total_extras": 23,
                 "bat": [
-                    _bat(1, "K Coe", "ct", "I Wade", "P Hewart", 12),
+                    _bat(1, "K Coe", "ct", "P Hewart", "I Wade", 12),
                     _bat(2, "D Phillips", "lbw", "P Hewart", None, 1),
                     _bat(3, "R Brooks", "b", "J Sheils", None, 52),
-                    _bat(4, "R Stoney", "ct", "S Keyworth", "P Hewart", 13),
+                    _bat(4, "R Stoney", "ct", "P Hewart", "S Keyworth", 13),
                     _bat(5, "C Brooks", "b", "M Partington", None, 14),
                     _bat(6, "C Parkinson", "lbw", "S Keyworth", None, 4),
                     _bat(7, "N Marsh", "run out", None, "C Greaves", 11),
                     _bat(8, "Shaukat", "b", "M Partington", None, 2),
                     _bat(9, "E Asif", "b", "M Partington", None, 5),
-                    _bat(10, "S Marsh", "ct", "J Sheils", "M Partington", 14),
+                    _bat(10, "S Marsh", "ct", "M Partington", "J Sheils", 14),
                     _bat(11, "A Iqbal", "not out", None, None, 0),
                 ],
                 "bowl": [
@@ -6027,7 +6031,7 @@ MATCHES = [
         "status": "Played", "last_updated": None,
         "players": [
             {"home_team": [
-                _player("J Sheils", 1), _player("G Young", 2, wicket_keeper=True), _player("C Greaves", 3),
+                _player("J Sheils", 1), _player("G Young", 2, wicket_keeper=True), _player("G Greaves", 3),
                 _player("M Partington", 4), _player("I Wade", 5), _player("C Greaves", 6),
                 _player("S Keyworth", 7), _player("D Willett", 8), _player("P Hewart", 9),
                 _player("A Redford", 10), _player("M Young", 11),
@@ -6049,7 +6053,7 @@ MATCHES = [
                 "bat": [
                     _bat(1, "J Sheils", "ct", "S Heighway", "S Heighway", 8),
                     _bat(2, "G Young", "ct", "B Hussain", None, 36),
-                    _bat(3, "C Greaves", "b", "F Fawad", None, 48),
+                    _bat(3, "G Greaves", "b", "F Fawad", None, 48),
                     _bat(4, "M Partington", "lbw", "F Fawad", None, 73),
                     _bat(5, "I Wade", "ct", "B Hussain", "F Fawad", 18),
                     _bat(6, "C Greaves", "ct", "F Fawad", "F Fawad", 1),
@@ -6079,13 +6083,13 @@ MATCHES = [
                     _bat(1, "A Shah", "b", "D Willett", None, 45),
                     _bat(2, "N Imtiaz", "b", "I Wade", None, 1),
                     _bat(3, "Z Abbas", "b", "P Hewart", None, 14),
-                    _bat(4, "U Ajmal", "ct", "M Young", "M Partington", 63),
+                    _bat(4, "U Ajmal", "ct", "M Partington", "M Young", 63),
                     _bat(5, "F Butt", "c&b", "D Willett", None, 21),
-                    _bat(6, "F Fawad", "ct", "D Willett", "M Partington", 24),
+                    _bat(6, "F Fawad", "ct", "M Partington", "D Willett", 24),
                     _bat(7, "K Hussain", "b", "M Partington", None, 0),
-                    _bat(8, "B Hussain", "ct", "J Sheils", "P Hewart", 10),
-                    _bat(9, "A Shah", "run out", None, None, 0),
-                    _bat(10, "S Heighway", "ct", "I Wade", "P Hewart", 0),
+                    _bat(8, "B Hussain", "ct", "P Hewart", "J Sheils", 10),
+                    _bat(9, "A Shah", "run out", None, "D Willett", 0),
+                    _bat(10, "S Heighway", "ct", "P Hewart", "I Wade", 0),
                     _bat(11, "R Holland", "not out", None, None, 1),
                 ],
                 "bowl": [
@@ -6137,13 +6141,13 @@ MATCHES = [
                 "extra_byes": 5, "extra_leg_byes": 0, "extra_wides": 9, "extra_no_balls": 0,
                 "extra_penalty_runs": 0, "total_extras": 14,
                 "bat": [
-                    _bat(1, "B Turnbull", "ct", "I Wade", "P Hewart", 37),
-                    _bat(2, "P Rigney", "ct", "G Greaves", "M Partington", 22),
+                    _bat(1, "B Turnbull", "ct", "P Hewart", "I Wade", 37),
+                    _bat(2, "P Rigney", "ct", "M Partington", "G Greaves", 22),
                     _bat(3, "S Meredith", "b", "P Hewart", None, 59),
                     _bat(4, "J Turnbull", "b", "S Keyworth", None, 5),
                     _bat(5, "P Marriot", "b", "M Partington", None, 38),
-                    _bat(6, "W Speret", "ct", "M Partington", "P Hewart", 4),
-                    _bat(7, "D Marriot", "ct", "S Dalton", "P Hewart", 9),
+                    _bat(6, "W Speret", "ct", "P Hewart", "M Partington", 4),
+                    _bat(7, "D Marriot", "ct", "P Hewart", "S Dalton", 9),
                     _bat(8, "R Lydon", "not out", None, None, 8),
                     _bat(9, "", "did not bat"), _bat(10, "", "did not bat"), _bat(11, "", "did not bat"),
                 ],
@@ -6165,7 +6169,7 @@ MATCHES = [
                 "bat": [
                     _bat(1, "I Wade", "b", "I Wilson", None, 10),
                     _bat(2, "D Moriarty", "b", "P Rigney", None, 19),
-                    _bat(3, "M Partington", "ct", "P Marriot", "I Wilson", 0),
+                    _bat(3, "M Partington", "ct", "I Wilson", "P Marriot", 0),
                     _bat(4, "C Greaves", "not out", None, None, 29),
                     _bat(5, "G Greaves", "not out", None, None, 19),
                     _bat(6, "G Young", "did not bat"), _bat(7, "P Hewart", "did not bat"),
@@ -6221,11 +6225,11 @@ MATCHES = [
                 "extra_byes": 0, "extra_leg_byes": 0, "extra_wides": 0, "extra_no_balls": 0,
                 "extra_penalty_runs": 0, "total_extras": 6,
                 "bat": [
-                    _bat(1, "M Masood", "ct", "I Wade", "P Hewart", 16),
+                    _bat(1, "M Masood", "ct", "P Hewart", "I Wade", 16),
                     _bat(2, "Najabeth", "run out", None, None, 2),
-                    _bat(3, "J Khan", "ct", "G Greaves", "P Hewart", 0),
+                    _bat(3, "J Khan", "ct", "P Hewart", "G Greaves", 0),
                     _bat(4, "M Aslam", "ct", "S Dalton", None, 20),
-                    _bat(5, "B Baker", "ct", "I Wade", "P Hewart", 10),
+                    _bat(5, "B Baker", "ct", "P Hewart", "I Wade", 10),
                     _bat(6, "I Khan", "lbw", "S Dalton", None, 3),
                     _bat(7, "D Hossain", "ct", "I Wade", "C Greaves", 38),
                     _bat(8, "M Waseem", "lbw", "I Wade", None, 19),
@@ -6513,7 +6517,7 @@ MATCHES = [
                 "extra_penalty_runs": 0, "total_extras": 9,
                 "bat": [
                     _bat(1, "G Bond", "lbw", "P Meehan", None, 1),
-                    _bat(2, "G Young", "c&b", "P Meehan", None, 16),
+                    _bat(2, "G Young", "ct", "P Meehan", "A Iqbal", 16),
                     _bat(3, "G Greaves", "ct", "P Meehan", "R Peacock", 6),
                     _bat(4, "M Partington", "lbw", "A Iqbal", None, 4),
                     _bat(5, "J Bond", "not out", None, None, 35),
