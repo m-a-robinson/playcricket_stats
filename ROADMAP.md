@@ -42,16 +42,35 @@ history behind the items marked *Done* below.
   2nd XI matches the user photographed for that season are transcribed
   into `scorebooks.py` (`scorebooks/2nd XI/2011/*.jpg`), replacing what
   would otherwise have been season-aggregate-only coverage. 2012-2013
-  still only have NMCL season averages (`nmcl_stats.py`, native Excel
-  this time, not scans) — no match-level source has turned up for those
-  two years yet, **though the user has uploaded 2nd XI scorebook photos
-  for both 2012 and 2013** (`scorebooks/2nd XI/2012/`,
+  still only have NMCL season averages for the **2nd XI** (`nmcl_stats.py`,
+  native Excel this time, not scans) — no match-level source has turned up
+  for the 2nd XI in those two years yet, **though the user has uploaded 2nd
+  XI scorebook photos for both 2012 and 2013** (`scorebooks/2nd XI/2012/`,
   `scorebooks/2nd XI/2013/`, plus a 2014 folder — 2014 already has some
   1st XI match-level coverage from CricketStatz) that are organised and
   ready for the same transcribe-and-cross-check treatment `scorebooks.py`
   already gave 2011, just not yet done. If real scorecards turn up for
   the gaps that remain, `cricketstatz_txt.py`'s pipeline is what would
   ingest them.
+- The **1st XI's 2012 season** is now fully transcribed from its scorebook
+  (`scorebooks/1xt XI/2012 1st XI/*.jpg`, 37 photos) and fully manually
+  verified: **all 18 matches**, each one checked page-by-page against its
+  original photo via an interactive sign-off review tool built for the
+  purpose (batch navigation, zoomable photo viewer, per-match notes/
+  checkbox sign-off stored in the artifact's own shared database). That
+  review, run over several rounds as the user worked through the batches,
+  caught several categories of error beyond the initial transcription pass
+  — most significantly a **systematic bowler/fielder-reversal bug** across
+  most of the season's catches (the scorebook's own HOW OUT column lists
+  the fielder directly under "caught", with the bowler in a separate
+  column — many of the original transcriptions had the two swapped),
+  found and fixed by re-checking all 86 "ct" dismissals in the season
+  against the photos; a handful of misread individual scores and missing
+  or incomplete bowling figures; and two player-identity corrections
+  (K Greaves → C Greaves, C Young → G Young) supplied from the user's own
+  knowledge of the real roster rather than readable from the page itself.
+  See development_notes.md's "2012 1st XI season" section for the full
+  account.
 - The **1st XI's 2004 season** is now fully transcribed from its scorebook
   (`scorebooks/1xt XI/2004 1st XI/*.jpg`, 46 photos plus two of that
   year's Calverley Cup Final): **all 24 matches** — 23 league games

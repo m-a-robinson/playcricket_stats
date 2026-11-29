@@ -190,6 +190,51 @@ See `scorebooks.py`'s own docstring for the season-level account, including
 the "G Bond"/"J Bond" retire-and-resume identity and the two matches with
 no legible date on the page.
 
+**Manual sign-off verification.** Beyond the second transcription pass
+above, the user asked for a way to check every match against the original
+photo personally rather than trust a re-read, however careful. An
+interactive review tool was built for this (a self-contained page with
+batch navigation across the 18 matches, a zoomable photo viewer alongside
+each rendered scorecard, and a per-match notes/checkbox sign-off stored in
+the tool's own shared database so progress and comments persist
+independently of any single conversation). Working through it in batches
+over several rounds, the user flagged and the following were each
+re-checked against the photo and corrected: Matches 1-3's individual
+scores, a repeated "K Greaves" scorebook slip corrected to the real
+player's name "C Greaves" (Matches 2 and 11, from the user's own knowledge
+of the roster rather than anything legible on the page), Match 4's J
+Sheils/J Bond scores (which a first attempt at the fix itself got backwards
+before the printed batsmen's total settled it the other way), Match 6's
+missing bowling figures, Match 8's reversed dismissal, and Match 9's
+misnamed batsman and several reversed fielder/bowler pairs. That in turn
+prompted a user report that catches across the season looked
+systematically wrong in the same direction, which led to a full re-audit of
+every one of the season's 86 "ct" dismissals against the photos (see
+below) — and, once all 18 matches were marked reviewed, six further notes
+(Matches 10, 12, 15, 16, 17, 18) covering more bowling figures, a
+stumping's missing fielder, a second "wrong name on the page" case (C
+Young → G Young), and a second player sharing a near-identical name as an
+existing one ("P Partington" distinct from "M Partington").
+
+**Systematic bowler/fielder re-audit.** The user's report — that most
+caught dismissals had the catcher and the bowler swapped — turned out to
+describe a real, pervasive transcription error: the scorebook's own HOW
+OUT column lists the dismissal type ("caught") with the catching fielder's
+name directly underneath it, in the same cramped box, while the bowler is
+recorded separately in its own BOWLER column — easy to misread as "fielder
+name, then bowler name" when a long bowler name simply wraps across two
+lines within its own column. Re-checking all 86 "ct" entries across all 18
+matches against the photos (cross-validated against each bowler's own
+wicket tally, which must equal the number of batsmen whose dismissal
+record names that bowler) found reversed pairs in Matches 5, 7, 8, 9, 10,
+11, and 14,
+a genuine caught-and-bowled wrongly split into two different people
+(Match 14), and confirmed (not changed) a couple of dismissals that looked
+suspicious on a first pass but turned out to already be correct once
+re-examined carefully (Match 6's self-caught M Partington, Match 12's M
+Partington/K Reyman pair) — a reminder that the fix for a systematic bug is
+still a case-by-case re-check, not a blanket find-and-swap.
+
 Digitizing this season also surfaced a small amount of team-identity
 fragmentation it didn't cause as well as some it did: Ashton Ladysmith CC,
 Elton Vale CC and Blackley CC 1st XIs each ended up as two team rows

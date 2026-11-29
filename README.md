@@ -191,9 +191,12 @@ CricketStatz + 37 CricketStatz-text matches, plus 77 NMCL season-aggregate
 rows (no match rows of their own) and 57 scorebook matches** (the 2010
 Failsworth Macedonia match, one 2007 2nd XI match, all 13 of the 2nd XI's
 2011 matches, all 24 of the 1st XI's 2004 matches including the
-Calverley Cup Final, and all 18 of the 1st XI's 2012 matches — see
+Calverley Cup Final, and all 18 of the 1st XI's 2012 matches — the last of
+these fully manually verified too, each match checked page-by-page against
+its original scorebook photo via an interactive sign-off review tool built
+for the purpose — see
 [development_notes.md](development_notes.md)'s "Milestone" section for the
-full list and what's still pending) — see
+full list) — see
 [development_notes.md](development_notes.md) for the exact reconciled
 totals once duplicates are removed. This is a **one-time build**; see
 "Play-Cricket — the one source that actually needs re-syncing" below for
